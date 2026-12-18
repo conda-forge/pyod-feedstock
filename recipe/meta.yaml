@@ -1,5 +1,5 @@
 {% set name = "pyod" %}
-{% set version = "3.6.9" %}
+{% set version = "3.6.10" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 9776cd6c9924788e5125d0829e42a9dbac58d17f795e269e50d4c96b40cf6fa7
+  sha256: 3c77320103cb23bebb8459cc0719bf65f090335e68af5d90a6952ebf3f351eeb
 
 build:
   number: 0
